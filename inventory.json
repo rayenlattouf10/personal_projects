@@ -1,0 +1,14 @@
+{
+    "Laptop": {
+        "price": 1200,
+        "quantity": 5
+    },
+    "Mouse": {
+        "price": 25,
+        "quantity": 15
+    },
+    "Keyboard": {
+        "price": 50,
+        "quantity": 0
+    }
+}
